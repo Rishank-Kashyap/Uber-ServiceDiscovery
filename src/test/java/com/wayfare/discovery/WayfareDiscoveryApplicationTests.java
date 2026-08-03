@@ -1,10 +1,10 @@
-package com.example.UberServiceDiscovery;
+package com.wayfare.discovery;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class UberServiceDiscoveryApplicationTests {
+class WayfareDiscoveryApplicationTests {
 
 	@Test
 	void contextLoads() {
